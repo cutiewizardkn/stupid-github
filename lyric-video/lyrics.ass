@@ -10,7 +10,7 @@ Style: K,Inter ExtraBold,34,&H00FFFFFF,&H00A0A0A0,&H00000000,&H64000000,1,0,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.37,0:00:04.10,K,,0,0,0,,{\k25}{\kf18}Go {\kf46}into {\kf34}my {\kf68}garden, {\kf18}pick {\kf18}the {\kf36}money {\kf50}off {\kf18}the {\kf25}tree
-Dialogue: 0,0:00:04.10,0:00:07.70,K,,0,0,0,,{\k14}{\kf18}I {\kf30}don't {\kf30}pay {\kf18}for {\kf54}nothing, {\kf82}baby, {\kf50}people {\kf18}pay {\kf29}me
-Dialogue: 0,0:00:07.70,0:00:11.30,K,,0,0,0,,{\k14}{\kf18}And {\kf18}you {\kf18}right {\kf115}beside {\kf18}me's {\kf34}just {\kf18}the {\kf49}icing {\kf18}on {\kf18}the {\kf18}dream
-Dialogue: 0,0:00:11.30,0:00:14.90,K,,0,0,0,,{\k2}{\kf13}I {\kf13}don't {\kf69}need {\kf13}you, {\kf13}I {\kf57}want {\kf13}you, {\kf25}and {\kf23}that's {\kf13}my {\kf56}favorite {\kf30}thing
+Dialogue: 0,0:00:00.37,0:00:04.10,K,,0,0,0,,Go into my garden, pick the money off the tree
+Dialogue: 0,0:00:04.10,0:00:07.70,K,,0,0,0,,I don't pay for nothing, baby, people pay me
+Dialogue: 0,0:00:07.70,0:00:11.30,K,,0,0,0,,And you right beside me's just the icing on the dream
+Dialogue: 0,0:00:11.30,0:00:14.90,K,,0,0,0,,I don't need you, I want you, and that's my favorite thing
